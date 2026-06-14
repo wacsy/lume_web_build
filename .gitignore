@@ -1,0 +1,39 @@
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# 数据库备份常见扩展名（根据实际情况调整）
+
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sql.zip
+
+# 但如果你希望追踪某些特定备份文件，可以用 ! 取反
+# 例如只保留 data_2025.sql，忽略其他所有 .sql
+# !data_2025.sql
+
+# 如果备份文件存放在固定目录，可以这样写
+# backups/*.sql
+# !backups/important.sql
+
+# 编辑器及临时文件
+*.swp
+*.swo
+*~
+.DS_Store?
+.idea/
+.vscode/
+*.log
+*.tmp
+
+# 数据库工具生成的文件（如 mysqldump 产生的临时文件）
+mysql_history
+.pgpass
+.psql_history
